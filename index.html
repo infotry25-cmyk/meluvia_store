@@ -28,19 +28,59 @@
 <section class="section" id="categories">
   <div class="sectionhead"><div class="eyebrow">Find your little favourite</div><h2>Made for every kind of lovely</h2><p>Small joys, thoughtfully handmade.</p></div>
   <div class="categories">
-    <a class="category" href="#shop" onclick="setFilter('Bouquets')"><span class="emoji">💐</span><strong>Flower Bouquets</strong><span>Flowers that stay</span></a>
-    <a class="category" href="#shop" onclick="setFilter('Hair Accessories')"><span class="emoji">🎀</span><strong>Hair Accessories</strong><span>Little finishing touches</span></a>
-    <a class="category" href="#shop" onclick="setFilter('Keychains & Charms')"><span class="emoji">🧸</span><strong>Keychains & Charms</strong><span>Carry a little joy</span></a>
-    <a class="category" href="#shop" onclick="setFilter('Personalised Gifts')"><span class="emoji">🎁</span><strong>Personalised Gifts</strong><span>Made just for them</span></a>
-  </div>
+
+<a class="category" href="#shop" onclick="setFilter('Bouquets')">
+  <span class="emoji">💐</span>
+  <strong>The Bloom Collection</strong>
+  <span>Our signature handmade bouquets</span>
+</a>
+
+<a class="category" href="#shop" onclick="setFilter('Little Things')">
+  <span class="emoji">🎀</span>
+  <strong>Little Things</strong>
+  <span>Accessories and everyday charms</span>
+</a>
+
+<a class="category" href="#shop" onclick="setFilter('Personalised Gifts')">
+  <span class="emoji">🎁</span>
+  <strong>Personal Touch</strong>
+  <span>Thoughtfully made just for them</span>
+</a>
+
+<a class="category" href="#shop" onclick="setFilter('Seasonal Gifts')">
+  <span class="emoji">🎄</span>
+  <strong>Seasonal Surprises</strong>
+  <span>Special collections for every season</span>
+</a>
+
+<a class="category" href="#shop" onclick="setFilter('Miniatures & Decor')">
+  <span class="emoji">✨</span>
+  <strong>Whimsy Collection</strong>
+  <span>Little creations, endless joy</span>
+</a>
+</div>
 </section>
+
 <section class="section" id="shop" style="background:#fbf9f2">
-  <div class="sectionhead"><div class="eyebrow">The Meluvia collection</div><h2>Find something to love</h2><p>These are sample listings. Update names, prices and photos before launch.</p></div>
-  <div class="shopbar"><button class="filter active" onclick="setFilter('All')">All</button><button class="filter" onclick="setFilter('Bouquets')">Bouquets</button><button class="filter" onclick="setFilter('Hair Accessories')">Hair accessories</button><button class="filter" onclick="setFilter('Keychains & Charms')">Keychains & charms</button><button class="filter" onclick="setFilter('Personalised Gifts')">Personalised gifts</button></div>
+  <div class="sectionhead">
+    <div class="eyebrow">The Meluvia collection</div>
+    <h2>Find something to love</h2>
+    <p>Thoughtfully handmade, just for you.</p>
+  </div>
+
+  <div class="shopbar">
+    <button class="filter active" onclick="setFilter('All')">All</button>
+    <button class="filter" onclick="setFilter('Bouquets')">The Bloom Collection</button>
+    <button class="filter" onclick="setFilter('Little Things')">Little Things</button>
+    <button class="filter" onclick="setFilter('Personalised Gifts')">Personal Touch</button>
+    <button class="filter" onclick="setFilter('Seasonal Gifts')">Seasonal Surprises</button>
+    <button class="filter" onclick="setFilter('Miniatures & Decor')">Whimsy</button>
+  </div>
+
   <div class="products" id="products"></div>
 </section>
 <section class="custom" id="custom"><div class="eyebrow">A gift with your touch</div><h2>Dream it. We'll make it.</h2><p>Have a colour, flower or special idea in mind? Tell us what you're imagining and we'll help create a little something made especially for you.</p><a class="btn" href="#contact">Ask about a custom order</a></section>
-<section class="section about" id="about"><div class="aboutart">🌷</div><div><div class="eyebrow">A little about us</div><h2>Handmade, with heart.</h2><p>Meluvia is a small creative corner for thoughtful handmade things. From cheerful flower bouquets to tiny everyday accessories, every piece is made with patience, care and a little extra love.</p><p>Thank you for supporting handmade and being part of our story.</p></div></section>
+Flower Bouquets
 <section class="section" id="contact" style="padding-top:20px;text-align:center"><div class="eyebrow">Let's make something lovely</div><h2 style="font-weight:400;color:var(--deep);font-size:36px">Questions or custom ideas?</h2><p style="color:var(--muted)">Place an order through your bag or contact us on Instagram.</p><a class="btn" href="https://www.instagram.com/" target="_blank" rel="noopener">Visit Instagram</a></section>
 </main>
 <footer class="footer"><div><div class="brand">MELUVIA</div><p>Handmade with love.<br>Little creations, endless happiness.</p></div><div><p>SHOP · CUSTOM ORDERS · OUR STORY</p><a href="#shop">Explore the collection</a><p>© <span id="year"></span> Meluvia. Made with care.</p></div></footer>
@@ -60,12 +100,22 @@
 </div></div>
 <script>
 const products=[
-{id:1,name:"Pastel Bloom Bouquet",category:"Bouquets",price:499,emoji:"💐",desc:"A soft, cheerful handmade flower bunch."},
-{id:2,name:"Mini Daisy Bouquet",category:"Bouquets",price:299,emoji:"🌼",desc:"A little bunch to brighten someone's day."},
-{id:3,name:"Bow Hair Clip",category:"Hair Accessories",price:99,emoji:"🎀",desc:"A sweet handmade bow for everyday styling."},
-{id:4,name:"Floral Hair Accessory",category:"Hair Accessories",price:149,emoji:"🌸",desc:"A delicate floral finishing touch."},
-{id:5,name:"Cute Bag Charm",category:"Keychains & Charms",price:129,emoji:"🧸",desc:"A tiny handmade friend for your bag."},
-{id:6,name:"Personalised Gift",category:"Personalised Gifts",price:249,emoji:"🎁",desc:"A thoughtful little gift made to order."}
+{id:1,name:"Petite Bloom Bouquet",category:"Bouquets",price:299,emoji:"💐",desc:"A delicate little handmade bouquet."},
+{id:2,name:"Classic Bloom Bouquet",category:"Bouquets",price:499,emoji:"🌷",desc:"A beautiful medium-sized floral arrangement."},
+{id:3,name:"Grand Bloom Bouquet",category:"Bouquets",price:899,emoji:"💐",desc:"A statement bouquet made with love."},
+
+{id:4,name:"Pastel Bow Hair Clip",category:"Hair Accessories",price:99,emoji:"🎀",desc:"A sweet handmade bow for everyday styling."},
+{id:5,name:"Floral Hair Accessory",category:"Hair Accessories",price:149,emoji:"🌸",desc:"A delicate floral finishing touch."},
+{id:6,name:"Cute Bag Charm",category:"Keychains & Charms",price:129,emoji:"🧸",desc:"A tiny handmade friend for your bag."},
+
+{id:7,name:"Personalised Gift Box",category:"Personalised Gifts",price:299,emoji:"🎁",desc:"A thoughtful gift made especially for someone."},
+{id:8,name:"Customised Bloom Gift",category:"Personalised Gifts",price:399,emoji:"💝",desc:"A personalised floral surprise."},
+
+{id:9,name:"Christmas Special",category:"Seasonal Gifts",price:299,emoji:"🎄",desc:"A festive handmade surprise."},
+{id:10,name:"Festive Gift Collection",category:"Seasonal Gifts",price:399,emoji:"✨",desc:"Limited-edition gifts for special seasons."},
+
+{id:11,name:"Miniature Creations",category:"Miniatures & Decor",price:149,emoji:"🌼",desc:"Tiny handmade creations for your space."},
+{id:12,name:"Handmade Room Decor",category:"Miniatures & Decor",price:249,emoji:"🏡",desc:"Little details to make your room special."}
 ];
 let cart={};let activeFilter="All";
 function money(n){return "₹"+n.toLocaleString("en-IN")}
